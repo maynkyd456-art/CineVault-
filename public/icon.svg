@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="FILMFLIX">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d1d1f" />
+      <stop offset="100%" stop-color="#0b0b0d" />
+    </linearGradient>
+    <linearGradient id="ffRed" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#ff4b55" />
+      <stop offset="48%" stop-color="#e50914" />
+      <stop offset="100%" stop-color="#9b050d" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)" />
+  <path
+    d="M168 104h196v64H238v66h104v62H238v112h-70V104z"
+    fill="url(#ffRed)"
+  />
+</svg>

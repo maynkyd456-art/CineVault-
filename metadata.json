@@ -1,0 +1,6 @@
+{
+  "name": "FILMFLIX",
+  "description": "Stream movies, TV shows, vertical reels, and any YouTube link with the cinematic FILMFLIX intro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
